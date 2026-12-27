@@ -1,46 +1,60 @@
-
-# HƯỚNG DẪN CÀI ĐẶT WEBSITE
+# HƯỚNG DẪN CÀI ĐẶT VÀ SỬ DỤNG WEBSITE
 
 ## 1. Yêu cầu hệ thống
 
 - Máy tính sử dụng Windows.
 - Trình duyệt Chrome hoặc Edge.
-- Node.js hỗ trợ node:sqlite.
-- Visual Studio Code (nếu cần sửa mã nguồn).
+- Node.js phiên bản 22.13.0 trở lên
+  có hỗ trợ SQLite.
 
-## 2. Cài đặt
+## 2. Tải mã nguồn
 
-Tải Node.js tại:
-https://nodejs.org/
+Truy cập:
+https://github.com/ttpuoc42/csn-da24tta-tranthanhphuoc-huongnghiep-xhnv
 
-Sau khi cài đặt, mở Terminal và kiểm tra:
+Chọn Code > Download ZIP.
+Sau đó giải nén toàn bộ mã nguồn.
 
-node -v
+## 3. Cài đặt Node.js
 
-## 3. Chạy chương trình
+Truy cập https://nodejs.org/
+Tải và cài đặt phiên bản LTS.
+
+## 4. Khởi động website
+
+Cách 1:
 
 - Mở thư mục scr.
 - Nhấp đúp vào file CHAY-SQLite.bat.
-- Mở địa chỉ website hiển thị trên Terminal.
-- Không đóng Terminal khi sử dụng website.
+- Mở trình duyệt và truy cập:
+  http://127.0.0.1:5173/
 
-## 4. Hướng dẫn sử dụng
+Cách 2:
 
-- Truy cập trang chủ.
-- Thực hiện bài trắc nghiệm định hướng.
-- Xem thông tin nghề nghiệp phù hợp.
-- Chọn lộ trình nghề nghiệp.
+- Mở Terminal tại thư mục scr.
+- Nhập lệnh: node server.mjs
+- Truy cập địa chỉ hiển thị trên Terminal.
+
+## 5. Sử dụng website
+
+- Xem thông tin nghề nghiệp.
+- Làm bài trắc nghiệm định hướng.
+- Xem lộ trình nghề nghiệp 4 năm.
 - Đánh dấu nhiệm vụ đã hoàn thành.
-- Ghi chú và theo dõi tiến độ cá nhân.
+- Lưu tiến độ và ghi chú cá nhân.
 
-## 5. Lưu trữ dữ liệu
+## 6. Cơ sở dữ liệu
 
-Website sử dụng SQLite để lưu dữ liệu
-khi chạy máy chủ Node.js.
+SQLite được khởi tạo khi chạy máy chủ.
+Không cần cài đặt MySQL hoặc XAMPP.
 
-LocalStorage hỗ trợ lưu dữ liệu trên
-trình duyệt trong chế độ tương ứng.
+## 7. Dừng website
 
-## 6. Dừng chương trình
+Nhấn Ctrl+C trong cửa sổ Terminal.
 
-Nhấn Ctrl+C trong Terminal để dừng máy chủ.
+## Thông tin tác giả
+
+- Sinh viên: Trần Thanh Phước
+- MSSV: 110124152
+- Lớp: DA24TTA
+- GVHD: TS. Thạch Kọng Saoane
